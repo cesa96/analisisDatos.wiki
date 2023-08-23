@@ -1,6 +1,3 @@
-# Configuración de los paquetes
-
-
 
 
 # Perfilamiento de datos
@@ -78,4 +75,8 @@ Una fila representa la entrada o salida de un producto del inventario. Cada movi
 -	Es valido que una fila no tenga ni ProveedorID ni ClienteID?
 -	Existen registros con el campo Cantidad en 0,  estos registros se deben tener en cuenta?
 -	El valor del campo TransaccionProductoID no es único en la tabla,  qué significado tiene cuando ese valor se encuentra en varias filas?
+
+# El notebook donde se realizaron los procesos se encuentra 
+
+
 
