@@ -78,5 +78,6 @@ Una fila representa la entrada o salida de un producto del inventario. Cada movi
 
 # El notebook donde se realizaron los procesos se encuentra 
 
+https://github.com/cesa96/analisisDatos/blob/main/MISW-ETL-Entendimiento.ipynb (Se utilizó el espacio de la tarea del tutorial para realizar el entendimiento de la nueva tabla)
 
 
